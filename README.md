@@ -1,8 +1,12 @@
-# ib-enem-bayes
+# Inferência bayesiana na nota de Matemática do ENEM
 
 <a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
+
+**Em uma frase:** no ENEM 2023, estudar em escola privada aparece associado a 62 pontos a mais em Matemática (HPD 95%: 54 a 70), mantidas a renda familiar e a escolaridade da mãe, e cada vez que a renda familiar dobra, a cerca de 25 pontos a mais. São associações, não efeitos causais. A base tem 1.008.903 participantes válidos, e a estimação usa uma amostra aleatória de 5.000.
+
+Leitura completa em [`reports/relatorio.pdf`](reports/relatorio.pdf); versão resumida em [`reports/slides.pdf`](reports/slides.pdf).
 
 **Trabalho final — Inferência Bayesiana.** Modelagem e predição bayesiana vs. abordagem
 frequentista para a **nota de Matemática do ENEM**, com regressão linear e priori conjugada
